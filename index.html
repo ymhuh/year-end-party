@@ -35,7 +35,7 @@ h2{font-size:62px;text-align:center;white-space:pre-line}
 .grid button:hover{background:var(--me)}.grid i{font-style:normal;font-size:52px;display:block;margin-bottom:8px}
 /* 모둠 메뉴 */
 .mn{padding:40px 70px 84px;gap:30px;align-items:stretch}.mn h2{font-size:46px}.mn .g{display:grid;grid-template-columns:190px 1fr;gap:16px;align-items:start}.mn .g>p{font-size:33px;padding-top:26px}.mn .g>div{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.mn button{background:#fff;border-radius:22px;padding:14px 24px;text-align:left;font-size:35px;height:94px;white-space:nowrap;overflow:hidden}.mn button:hover,.mn .star{background:var(--me)}
+.mn button{background:#fff;border-radius:22px;padding:14px 24px;text-align:left;font-size:35px;height:94px;white-space:nowrap;overflow:hidden}.mn button:hover{background:var(--soft)}
 /* 코너 */
 .ch{background:var(--me)}.ch .ic{font-size:150px;line-height:1}.ch h1{font-size:128px;text-align:center}.ch .note{font-size:42px}
 /* 얼굴 */
@@ -90,7 +90,7 @@ const DECK=[
 {t:'cover'},
 {t:'menu'},
 
-{ch:'AI가 배운 우리 말투',g:'카톡으로 놀기',star:1,icon:'🤖',how:'말도 안 되는 상황에 우리를 넣어봤습니다. 전부 AI가 지어낸 말'},
+{ch:'AI가 배운 우리 말투',g:'카톡으로 놀기',icon:'🤖',how:'말도 안 되는 상황에 우리를 넣어봤습니다. 전부 AI가 지어낸 말'},
 {t:'ai',q:'배가 아픈데 똥이 나올 것 같다.\n근데 화장실이 없다',m:[['jinsung','여러분 저 비상임다~!! 화장실 위치 투표 올릴게유 ㅠㅠ 1분 안에 부탁드림당'],['jiyeon','호오옥시 근처에 화장실 있나유...?!!! 저 지금 너어어무 급해요오ㅠㅠㅠㅠ'],['seeum','잠시만여 저 지금 말 걸면 안 됩니댜.... 좌송죄송ㅠ.ㅠ'],['yujeong','저 지금 . . . 움직이면 안 돼요 . . . 장 이슈입니다 . .'],['youngmin','나 먼저 간다.. 찾지마..'],['hyewon','야 나 쌀거가틈 ㅋㅋㅋㅋㅋㅋ아 웃기지마 진짜 나온다고!!!!'],['hyunwoo','좀 위험한데ㅋㅋㅋ 아 괜찮아졌어요~ 아 아니네요ㄷㄷㄷ'],['yerin','언니이 ㅠㅠㅠ 저 배가 넘넘 아파요오 !!! 우리 꼭 살아서 만나요 !!! 🫶🏻'],['jebin','저는 이미 늦었슴다']]},
 {t:'ai',q:'엘리베이터에서 방귀를 뀌었는데\n문이 열리고 사람들이 탄다',m:[['jinsung','방금 누구인지 투표 올렸슴돠~!! 참고로 저는 아님다 🤓 (1표 받음)'],['jiyeon','헉 죄송해요오ㅠㅠㅠㅠ 호오옥시 다음 거 타시는 건 어떠실까요......?!'],['seeum','어머머머멈 누구야 ㅡ.ㅡ ㅋㅋㅋㅋㅋㅋㅋㅋ (본인임)'],['yujeong','제가 그런 건 아닌데요 . . . 사과는 드릴게요 . . .'],['youngmin','제가 탔을 때부터 났어요 ^_^'],['hyewon','아 나 아니라고!!!! 왜 다 나 봐 ㅋㅋㅋㅋㅋㅋ♥️'],['hyunwoo','ㄷㄷㄷ냄새 좀 나네요~ 저도 방금 탔어요ㅋㅋㅋ'],['yerin','넘넘 죄송해요오 !!! 제가 향수 뿌릴게요 !!! 💗'],['jebin','(12층까지 아무 말도 안 함)']]},
 {t:'ai',q:'치킨을 시켰는데 한 명이 닭다리 두 개를 다 먹었다',m:[['jinsung','범인 색출 투표 올렸슴돠~!! 익명 아닙니다 👍'],['jiyeon','아냐아냐 나 원래 퍽퍽살 좋아해!!! 진짜루!!!!ㅠㅠ (눈물)'],['seeum','누구야~~~~ 입에 기름 묻은 사람 손 들어봐유~ㅋㅋㅋㅋㅋ'],['yujeong','저는 아무거나 . . . 근데 다리는 제 거였는데 . . .'],['youngmin','이 닭은 원래 다리가 없었어 (입 닦는 중)'],['hyewon','어 나야 맛있더라 ♥️♥️♥️'],['hyunwoo','하나 더 시킬까요~? 그것도 제가 먹을게요ㅋㅋㅋ'],['yerin','다들 사이좋게 먹어요오 ㅠㅠㅠ 저는 목도 좋아해요 !!!'],['jebin','저는 감튀 다 먹었슴다']]},
@@ -102,10 +102,10 @@ const DECK=[
 {t:'ai',q:'좀비 떼가\n정자역에 나타났다',m:[['jinsung','공격조 참석 여부 투표 올렸슴돠~! 물리신 분도 투표권 있슴다 👍'],['jiyeon','여러분 다들 괜찮아요오?!!! 호오옥시 물린 사람은 미리 말해주구ㅠㅠㅠ'],['seeum','저 15뷴 정도 늦을 거 같습니댜 좀비가 길을 막아서...🥹'],['yujeong','저 좀비랑 친해졌어요 . . . 생각보다 착해요 ㅎㅋ'],['youngmin','못생긴 사람부터 문대 언냐들 조심해 ^_^'],['hyewon','영민이 벌써 좀비 아님? 구라같애 인증좀'],['hyunwoo','아 저 물렸네요~ 미안미안ㅋㅋㅋ'],['yerin','좀비 언니 오빠들두 추워보여요 ㅠㅠ 담요 드릴까요 ???'],['jebin','저는 문 잠그고 들어가 있겠슴다 고생하십쇼~']]},
 {t:'ai',q:'억울하게 경찰서에 왔다. 전화는 딱 한 통',m:[['jinsung','저 꺼내줄지 말지 투표 올려주세유~!! ...반대 8표 누구임까?!! ㅠㅠ'],['jiyeon','여보세요?!! 나 경찰서인데 호오옥시 저녁은 먹었어?ㅠㅠ'],['seeum','(3분째 웃는 중) ㅋㅋㅋㅋ아 웃을 때가 아닌데ㅋㅋㅋㅋㅋ'],['yujeong','치킨 반반이요 . . . 아 잘못 걸었다 . . .'],['youngmin','어 나야 별일 아니고.. 너도 공범이라고 했어 ^_^'],['hyewon','야 나 잡혀옴 ㅋㅋㅋㅋㅋ 빨리와 올때 커피'],['hyunwoo','구경 왔는데요~ 아 못 나간대요ㄷㄷㄷ'],['yerin','언니이 ㅠㅠㅠ 저 진짜 아무것도 안 했어요오 !!! 근데 여기 넘 친절해요 !!!'],['jebin','안 받네요 (끊음)']]},
 
-{ch:'눈 · 코 · 입',star:1,icon:'👀',how:'눈, 코, 입을 하나씩 공개. 누구인지 먼저 외치기'},
+{ch:'눈 · 코 · 입',icon:'👀',how:'눈, 코, 입을 하나씩 공개. 누구인지 먼저 외치기'},
 ...['jebin','yujeong','jinsung','jiyeon','youngmin','hyunwoo','seeum','yerin','hyewon'].map(who=>({t:'face',who})),
 
-{ch:'시상식',g:'시상',star:1,icon:'🏆',how:'9명이 다 있는 추석방 카톡으로만 뽑은 상'},
+{ch:'시상식',g:'시상',icon:'🏆',how:'9명이 다 있는 추석방 카톡으로만 뽑은 상'},
 {t:'award',name:'공식 사진작가',who:['jiyeon'],why:'사진·영상 156개 중 96개를 올림',m:[['jiyeon','중국 여행 사진 잘 봤어 얘들아'],['jiyeon','셀카 연습 좀 하자.....'],['jiyeon','저화질을 뚫고 나오는 예린이 미모와 목소리 감상하셔요 여러분🥹🤍']]},
 {t:'award',name:'인간 이모티콘',who:['yujeong'],why:'말한 59번 중 15번이 이모티콘. 2위는 3번',m:[['yujeong','우리 원래 첫판으로 내기한거 아니야 ~?'],['yujeong','압도적으로 이겼지만 승리는 나의 것이 아니었구나 ..'],['yujeong','분좋카로 떠납시다... 제가 쏠게요 호호~^^ 🍁🧁']]},
 {t:'award',name:'질문 폭격기',who:['jinsung'],why:'물음표 19번. 2위 유정은 10번',m:[['jinsung','이거 약간 빡센 연주회 아니지?'],['jinsung','GPT 구독했어?'],['jinsung','거암아트홀이 어디야…?'],['jinsung','몇명이나 와?!?!']]},
@@ -142,7 +142,7 @@ let cup=null,drawn=null,pics=[],pool=[],order=[];
 const face=x=>P[x]?`${av(x)}${P[x]}`:esc(x),nameKey=Object.fromEntries(Object.entries(P).map(([k,v])=>[v,k]));
 const R={
 cover:()=>`<div class="s cover"><p class="date">2027년 1월 17일 일요일</p><h1>2027 신년회</h1><div class="crew">${Object.keys(P).map((w,n)=>`<div style="--d:${-n*.31}s">${body(w,'stand')}<p class="j">${P[w]}</p></div>`).join('')}</div></div>`,
-menu:()=>`<div class="s mn"><h2>오늘 뭐 할까? <span style="font-size:28px">하고 싶은 걸 골라주세요</span></h2>${grp.map(g=>`<div class="g"><p class="j">${g[0].g}</p><div>${g.map(c=>`<button class="j ${c.star?'star':''}" data-go="${c.n}">${c.icon} ${c.ch}</button>`).join('')}</div></div>`).join('')}</div>`,
+menu:()=>`<div class="s mn"><h2>오늘 뭐 할까? <span style="font-size:28px">하고 싶은 걸 골라주세요</span></h2>${grp.map(g=>`<div class="g"><p class="j">${g[0].g}</p><div>${g.map(c=>`<button class="j" data-go="${c.n}">${c.icon} ${c.ch}</button>`).join('')}</div></div>`).join('')}</div>`,
 ch:s=>`<div class="s ch"><div class="ic">${s.icon}</div><h1>${s.ch}</h1><p class="note">${s.how}</p></div>`,
 face:s=>`<div class="s fc"><h2>이 사람은 누구?</h2><div class="row"><div class="pw"><img class="pt" alt="눈, 코, 입 조각" src="${IMG[s.who+'_parts']}"><i class="j cv e1" data-s="1">눈</i><i class="j cv e2" data-s="1">눈</i><i class="j cv n" data-s="2">코</i><i class="j cv m" data-s="3">입</i></div><div class="ans h" data-s="4"><img class="av" alt="${P[s.who]}" src="${IMG[s.who+'_face']}"><p class="j">${P[s.who]}</p></div></div></div>`,
 ai:s=>`<div class="s aa"><h2>${esc(s.q.replace(/\n/g,' '))}<small>AI가 지어낸 말이에요</small></h2><div class="ag">${s.m.map(([w,x],n)=>`<div class="h" data-s="${n+1}">${av(w)}<p><b class="j">${P[w]}</b>${esc(x)}</p></div>`).join('')}</div></div>`,
